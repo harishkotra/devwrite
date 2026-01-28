@@ -80,3 +80,14 @@ npm run start
 *   **AI Glue**: `ollama` npm package.
 *   **Frontend**: React + Vite (displays real-time SSE stream).
 *   **Communication**: Server-Sent Events (SSE) for streaming agent thought processes.
+
+## Output Example
+
+<img width="1329" height="1108" alt="screencapture-localhost-5173-2026-01-28-18_42_58" src="https://github.com/user-attachments/assets/0269d841-e604-42f7-8902-b6161896c69d" />
+<img width="1329" height="1108" alt="screencapture-localhost-5173-2026-01-28-18_43_23" src="https://github.com/user-attachments/assets/1352dcbf-c3f8-4c0b-902c-f66dde9f3b62" />
+<img width="1329" height="1108" alt="screencapture-localhost-5173-2026-01-28-18_43_27" src="https://github.com/user-attachments/assets/72e03202-ee2a-4d83-b2c4-4fff4764b93d" />
+<img width="1329" height="1108" alt="screencapture-localhost-5173-2026-01-28-18_44_05" src="https://github.com/user-attachments/assets/594cb928-303f-46d8-8bc2-c19e131b103b" />
+<img width="1329" height="1108" alt="screencapture-localhost-5173-2026-01-28-18_45_24" src="https://github.com/user-attachments/assets/d095344a-b8c9-4cfb-afac-c73f17b68673" />
+<img width="1329" height="1108" alt="screencapture-localhost-5173-2026-01-28-18_45_40" src="https://github.com/user-attachments/assets/89ea2c80-eeeb-4230-9c93-f534ed120e43" />
+<img width="1329" height="1108" alt="screencapture-localhost-5173-2026-01-28-18_46_46" src="https://github.com/user-attachments/assets/822e4957-a0b7-4937-8a32-d5286237711e" />
+<img width="1329" height="1108" alt="screencapture-localhost-5173-2026-01-28-18_47_57" src="https://github.com/user-attachments/assets/c27b3ab2-751a-486f-9d01-04ee67979cfd" />
