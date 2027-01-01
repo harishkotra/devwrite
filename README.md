@@ -91,3 +91,15 @@ npm run start
 <img width="1329" height="1108" alt="screencapture-localhost-5173-2026-01-28-18_45_40" src="https://github.com/user-attachments/assets/89ea2c80-eeeb-4230-9c93-f534ed120e43" />
 <img width="1329" height="1108" alt="screencapture-localhost-5173-2026-01-28-18_46_46" src="https://github.com/user-attachments/assets/822e4957-a0b7-4937-8a32-d5286237711e" />
 <img width="1329" height="1108" alt="screencapture-localhost-5173-2026-01-28-18_47_57" src="https://github.com/user-attachments/assets/c27b3ab2-751a-486f-9d01-04ee67979cfd" />
+
+## License
+
+MITNC-1.1: MIT-style terms plus a No Capture clause.
+
+Use, copy, modify, merge, publish, distribute and sell this freely, commercial use included.
+
+It is not OSI open source. A lab that trains on public knowledge and then restricts public
+research, or VIP-gates frontier models to a hand-picked few, is excluded from the license
+until that conduct has been cured publicly for 30 consecutive days.
+
+See [LICENSE](LICENSE) for the full text.
